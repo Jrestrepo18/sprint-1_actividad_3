@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "sprint-1_actividad_3/1.0.0": {
+        "runtime": {
+          "sprint-1_actividad_3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sprint-1_actividad_3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
